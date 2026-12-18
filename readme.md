@@ -2,6 +2,9 @@
 🧩👾 miror.ayhanmansur
 <br>
 <br>
+<img width="1890" height="967" alt="Screenshot 2026-12-18 033212" src="https://github.com/user-attachments/assets/927dd75c-f4fc-445c-8926-a975640ef3c3" />
+<br>
+<br>
 <a href="https://github.com/AyhanMansur/miror.ayhanmansur">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=24C6DC&center=true&vCenter=true&width=640&lines=Mirror+for+Iranian+servers;Networking+and+VPN+tunnel+scripts;Download+fast+from+an+Iran+VPS;Panels+%7C+Tunnels+%7C+Self-hosted+apps" alt="Typing animation"/>
 </a>
