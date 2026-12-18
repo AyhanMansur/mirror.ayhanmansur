@@ -1,7 +1,4 @@
 <div align="center">
-🧩👾 miror.ayhanmansur
-<br>
-<br>
 <img width="1890" height="967" alt="Screenshot 2026-12-18 033212" src="https://github.com/user-attachments/assets/927dd75c-f4fc-445c-8926-a975640ef3c3" />
 <br>
 <br>
