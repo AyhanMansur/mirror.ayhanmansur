@@ -46,7 +46,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/AyhanMansur/miror.ayhanmansur/
 اگر `raw.githubusercontent.com` روی سرور شما باز نمی‌شود، از صفحه‌ی میرور استفاده کنید:
 
 ```bash
-bash <(curl -Ls https://ayhanmansur.github.io/miror.ayhanmansur/xui-install.sh)
+bash <(curl -Ls https://mirror.ayhandevlopper.kdns.fr/xui-install.sh)
 ```
 
 یا از سرور میرور ایران خودتان (آدرس را با دامنه‌ی خود عوض کنید):
