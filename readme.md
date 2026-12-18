@@ -203,8 +203,8 @@ cd miror.ayhanmansur
 
 | منبع | آدرس |
 |---|---|
-| مخزن این پروژه | [AyhanMansur/miror.ayhanmansur](https://github.com/AyhanMansur/miror.ayhanmansur) |
-| صفحه‌ی وب میرور | [ayhanmansur.github.io/miror.ayhanmansur](https://ayhanmansur.github.io/miror.ayhanmansur/) |
+| مخزن این پروژه | [AyhanMansur/mirror.ayhanmansur](https://github.com/AyhanMansur/mirror.ayhanmansur) |
+| صفحه‌ی وب میرور | [mirror.ayhandevlopper.kdns.fr/](https://mirror.ayhandevlopper.kdns.fr/) |
 
 ---
 
