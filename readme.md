@@ -40,7 +40,7 @@ flowchart LR
 روی سرور با دسترسی **root** اجرا کنید. به‌عنوان مثال برای نصب پنل x-ui:
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/AyhanMansur/miror.ayhanmansur/main/xui-install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/AyhanMansur/mirror.ayhanmansur/main/xui-install.sh)
 ```
 
 اگر `raw.githubusercontent.com` روی سرور شما باز نمی‌شود، از صفحه‌ی میرور استفاده کنید:
@@ -62,7 +62,7 @@ bash <(curl -Ls https://YOUR-IRAN-MIRROR/xui-install.sh)
 
 ```bash
 # 1) دانلود فایل
-curl -fsSL -o script.sh https://raw.githubusercontent.com/AyhanMansur/miror.ayhanmansur/main/xui-install.sh
+curl -fsSL -o script.sh https://raw.githubusercontent.com/AyhanMansur/mirror.ayhanmansur/main/xui-install.sh
 
 # 2) خواندن محتوا
 less script.sh
